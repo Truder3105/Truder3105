@@ -18,7 +18,7 @@
 Construyo APIs REST con Spring Boot, interfaces web con Angular y aplicaciones con IA integrada; dos de ellas ya están desplegadas y funcionando en producción con Google Gemini API.
 Estoy cerrando Ingeniería de Sistemas y busco mi primera oportunidad como desarrollador junior para aportar bases sólidas y seguir creciendo en sistemas empresariales e IA aplicada.
 
-[![Email: julianortizbo@gmail.com][b-mail]](mailto:julianortizbo@gmail.com)
+[![Email: julianortizb0@gmail.com][b-mail]](mailto:julianortizb0@gmail.com)
 [![LinkedIn: Julian Esteban Ballesteros Ortiz][b-in]](https://www.linkedin.com/in/julian-esteban-ballesteros-ortiz-5ab94a421/)
 ![Ubicación: Villa de San Diego de Ubaté, Colombia][b-loc]
 ![Estado: abierto a mi primer rol junior en software, backend/frontend o IA][b-open]
@@ -105,7 +105,7 @@ Actualmente curso la Especialización en Inteligencia Artificial como opción de
 
 Busco mi primera oportunidad como desarrollador junior en software (backend con Spring Boot, frontend con Angular o integración de IA); si en tu equipo suma alguien con bases claras y ganas de aprender rápido, conversemos.
 
-**[julianortizbo@gmail.com](mailto:julianortizbo@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/julian-esteban-ballesteros-ortiz-5ab94a421/)
+**[julianortizb0@gmail.com](mailto:julianortizb0@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/julian-esteban-ballesteros-ortiz-5ab94a421/)
 
 <details>
 <summary><b>English summary</b></summary>
@@ -114,7 +114,7 @@ Busco mi primera oportunidad como desarrollador junior en software (backend con 
 Systems and Computer Engineering student in final graduation stage at Universidad de Cundinamarca (Colombia), currently completing a Specialization in Artificial Intelligence as my degree option.
 Junior software developer focused on building REST APIs with Spring Boot, reactive UIs with Angular, and web apps integrated with the Google Gemini API — two of them deployed and live on Vercel.
 Currently building the foundations of an AI-assisted ERP (Spring Boot, Angular, PostgreSQL, Docker, Kiro spec-driven agents).
-Open to entry-level / junior software and AI roles · Spanish (native), English (B1) · julianortizbo@gmail.com
+Open to entry-level / junior software and AI roles · Spanish (native), English (B1) · julianortizb0@gmail.com
 
 </details>
 
@@ -123,7 +123,7 @@ Open to entry-level / junior software and AI roles · Spanish (native), English 
   El único badge con fondo de acento es el de disponibilidad (elemento destacado de su sección).
   LinkedIn usa un logo propio en base64: simple-icons ya no incluye la marca.
 -->
-[b-mail]: https://img.shields.io/badge/julianortizbo%40gmail.com-161B22?style=flat&logo=gmail&logoColor=38BDF8
+[b-mail]: https://img.shields.io/badge/julianortizb0%40gmail.com-161B22?style=flat&logo=gmail&logoColor=38BDF8
 [b-in]: https://img.shields.io/badge/LinkedIn-161B22?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzM4QkRGOCIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNSAyaDE0YTMgMyAwIDAgMSAzIDN2MTRhMyAzIDAgMCAxLTMgM0g1YTMgMyAwIDAgMS0zLTNWNWEzIDMgMCAwIDEgMy0zWm0xLjIgOHY4aDN2LThoLTNabTEuNS00LjRhMS42IDEuNiAwIDEgMCAwIDMuMiAxLjYgMS42IDAgMCAwIDAtMy4yWk0xMSAxMHY4aDN2LTQuMmMwLTEuMS42LTEuOCAxLjUtMS44czEuNC42IDEuNCAxLjdWMThoM3YtNC44YzAtMi40LTEuMy0zLjQtMy4xLTMuNC0xLjMgMC0yLjIuNi0yLjggMS40VjEwaC0zWiIvPjwvc3ZnPg==
 [b-loc]: https://img.shields.io/badge/Ubat%C3%A9%2C_Colombia-161B22?style=flat&logo=googlemaps&logoColor=38BDF8
 [b-open]: https://img.shields.io/badge/Disponible-Primer_rol_Junior_%C2%B7_Software_%26_IA-38BDF8?style=flat&labelColor=161B22
