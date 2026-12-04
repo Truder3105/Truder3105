@@ -110,7 +110,7 @@ I am looking for my first Junior Software Developer opportunity (Spring Boot bac
 
 <br>
 
-[![Ver perfil completo en Español][b-es]](./README.es.md)
+[![Ver perfil completo en Español][b-es]](https://github.com/Truder3105/Truder3105/blob/main/README.es.md)
 
 <details>
 <summary><b> Desplegar resumen en Español aquí mismo</b></summary>
@@ -119,7 +119,7 @@ I am looking for my first Junior Software Developer opportunity (Spring Boot bac
 Estudiante de Ingeniería de Sistemas y Computación en etapa de grado (Universidad de Cundinamarca, Seccional Ubaté), cursando la Especialización en Inteligencia Artificial como opción de grado.
 Desarrollo APIs REST con Spring Boot (Spring Security/JWT), interfaces reactivas con Angular y aplicaciones web con Google Gemini API — dos de ellas desplegadas en producción sobre Vercel ([PeriféricosPRO](https://perifericos-chat-bot.vercel.app/) y [Sistema RST](https://chat-bot-regimen-simple-de-tributac.vercel.app/)).
 Actualmente construyo las fundaciones de un ERP asistido por agentes de IA bajo Spec-Driven Development (Spring Boot, Angular, PostgreSQL, Docker, Kiro).
-Abierto a mi primer rol Junior en desarrollo de software o IA aplicada · **[Abrir presentación completa en Español →](./README.es.md)**
+Abierto a mi primer rol Junior en desarrollo de software o IA aplicada · **[Abrir presentación completa en Español →](https://github.com/Truder3105/Truder3105/blob/main/README.es.md)**
 
 </details>
 

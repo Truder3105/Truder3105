@@ -108,7 +108,7 @@ Busco mi primera oportunidad como desarrollador junior en software (backend con 
 
 <br>
 
-[![Back to English Profile][b-en]](./README.md)
+[![Back to English Profile][b-en]](https://github.com/Truder3105)
 
 <!--
   Badges: 12 de 12 permitidos · estilo flat · fondo superficie #161B22 · logo en acento #38BDF8.
