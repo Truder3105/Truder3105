@@ -19,7 +19,9 @@
 #>
 param(
   [string]$Avatar = 'assets/avatar.jpg',
-  [double]$FocusY = 0.42
+  [double]$FocusY = 0.42,
+  [ValidateSet('en','es')]
+  [string]$Lang = 'en'
 )
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
@@ -74,6 +76,22 @@ $avatarUri = $null
 if (Test-Path $avatarPath) { $avatarUri = Get-AvatarDataUri $avatarPath $FocusY }
 else { Write-Host "No se encontro $Avatar - se genera el banner con placeholder." }
 
+$copy = if ($Lang -eq 'es') {
+  @{
+    title  = "Julian Esteban Ballesteros Ortiz &#8212; Desarrollador de Software Junior (Spring Boot + Angular + IA). Ubat&#233;, Colombia. En etapa final de Ingenier&#237;a de Sistemas."
+    role   = "Desarrollador de Software Junior &#183; Spring Boot + Angular &#183; Integraci&#243;n de IA"
+    status = "Pr&#243;ximo a graduarme &#8212; abierto a mi primer rol en software e IA"
+    suffix = "-es"
+  }
+} else {
+  @{
+    title  = "Julian Esteban Ballesteros Ortiz &#8212; Junior Software Developer (Spring Boot + Angular + AI Integration). Ubat&#233;, Colombia. Graduating soon, open to entry-level software and AI roles."
+    role   = "Junior Software Developer &#183; Spring Boot + Angular &#183; AI Integration"
+    status = "Graduating soon &#8212; open to my first Junior Software &amp; AI role"
+    suffix = ""
+  }
+}
+
 foreach ($name in $themes.Keys) {
   $t = $themes[$name]
 
@@ -95,7 +113,7 @@ foreach ($name in $themes.Keys) {
 
   $svg = @"
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title">
-  <title id="title">Julian Esteban Ballesteros Ortiz &#8212; Desarrollador de Software Junior (Spring Boot + Angular + IA). Ubat&#233;, Colombia. En etapa final de Ingenier&#237;a de Sistemas.</title>
+  <title id="title">$($copy.title)</title>
   <defs>
     <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.2" fill="$($t.dot)"/>
@@ -118,18 +136,19 @@ foreach ($name in $themes.Keys) {
   <!-- Texto -->
   <text x="72" y="92" font-family="$mono" font-size="15" letter-spacing="1.5" fill="$($t.muted)">github.com/Truder3105</text>
   <text x="72" y="148" font-family="$mono" font-size="40" font-weight="700" letter-spacing="-0.5" fill="$($t.text)">Julian Esteban Ballesteros Ortiz</text>
-  <text x="72" y="192" font-family="$sans" font-size="21" fill="$($t.text)">Desarrollador de Software Junior &#183; Spring Boot + Angular &#183; Integraci&#243;n de IA</text>
+  <text x="72" y="192" font-family="$sans" font-size="21" fill="$($t.text)">$($copy.role)</text>
   <line x1="72" y1="226" x2="880" y2="226" stroke="$($t.border)" stroke-width="1"/>
   <text x="72" y="262" font-family="$sans" font-size="16" fill="$($t.muted)">Ubat&#233;, Cundinamarca, Colombia</text>
   <circle cx="336" cy="256.5" r="4" fill="$($t.accent)"/>
-  <text x="350" y="262" font-family="$sans" font-size="16" fill="$($t.text)">Pr&#243;ximo a graduarme &#8212; abierto a mi primer rol en software e IA</text>
+  <text x="350" y="262" font-family="$sans" font-size="16" fill="$($t.text)">$($copy.status)</text>
 
 $avatarBlock
   <circle cx="1040" cy="160" r="76" fill="none" stroke="$($t.accent)" stroke-width="2"/>
 </svg>
 "@
 
-  $out = Join-Path $assetsDir "banner-$name.svg"
+  $fileName = "banner-$name$($copy.suffix).svg"
+  $out = Join-Path $assetsDir $fileName
   [System.IO.File]::WriteAllText($out, $svg, (New-Object System.Text.UTF8Encoding $false))
-  Write-Host ("Generado: assets/banner-{0}.svg ({1:N0} KB)" -f $name, ((Get-Item $out).Length / 1KB))
+  Write-Host ("Generado: assets/{0} ({1:N0} KB)" -f $fileName, ((Get-Item $out).Length / 1KB))
 }
