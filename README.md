@@ -63,23 +63,23 @@ I am currently completing a Specialization in Artificial Intelligence as my degr
 
 ## `04` GitHub Activity
 
-<!-- Languages: HTML, CSS (markup) and Jupyter Notebook (output cells inflate byte counts) are excluded. -->
+<!-- Self-hosted SVG cards refreshed automatically via .github/workflows/update-stats.yml -->
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Truder3105&locale=en&show_icons=true&hide=stars&hide_rank=true&include_all_commits=true&card_width=420&border_radius=6&bg_color=0D1117&title_color=38BDF8&text_color=E6EDF3&icon_color=38BDF8&border_color=30363D">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Truder3105&locale=en&show_icons=true&hide=stars&hide_rank=true&include_all_commits=true&card_width=420&border_radius=6&bg_color=FFFFFF&title_color=0284C7&text_color=1F2328&icon_color=0284C7&border_color=D0D7DE">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
     <img
       height="170"
-      alt="GitHub stats for Truder3105: total commits, pull requests, issues, and contributed repositories"
-      src="https://github-readme-stats.vercel.app/api?username=Truder3105&locale=en&show_icons=true&hide=stars&hide_rank=true&include_all_commits=true&card_width=420&border_radius=6&bg_color=0D1117&title_color=38BDF8&text_color=E6EDF3&icon_color=38BDF8&border_color=30363D">
+      alt="GitHub stats for Truder3105: public commits, public repositories, pull requests, and issues"
+      src="./assets/stats-dark.svg">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Truder3105&locale=en&layout=compact&langs_count=6&hide=jupyter%20notebook,html,css&card_width=320&border_radius=6&bg_color=0D1117&title_color=38BDF8&text_color=E6EDF3&border_color=30363D">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Truder3105&locale=en&layout=compact&langs_count=6&hide=jupyter%20notebook,html,css&card_width=320&border_radius=6&bg_color=FFFFFF&title_color=0284C7&text_color=1F2328&border_color=D0D7DE">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg">
     <img
       height="170"
       alt="Most used programming languages across Truder3105's public repositories"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=Truder3105&locale=en&layout=compact&langs_count=6&hide=jupyter%20notebook,html,css&card_width=320&border_radius=6&bg_color=0D1117&title_color=38BDF8&text_color=E6EDF3&border_color=30363D">
+      src="./assets/langs-dark.svg">
   </picture>
 </p>
 

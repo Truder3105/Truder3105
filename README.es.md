@@ -62,22 +62,23 @@ Actualmente curso la Especialización en Inteligencia Artificial como opción de
 
 ## `04` Actividad en GitHub
 
+<!-- Tarjetas SVG propias actualizadas automáticamente vía .github/workflows/update-stats.yml -->
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Truder3105&locale=es&show_icons=true&hide=stars&hide_rank=true&include_all_commits=true&card_width=420&border_radius=6&bg_color=0D1117&title_color=38BDF8&text_color=E6EDF3&icon_color=38BDF8&border_color=30363D">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Truder3105&locale=es&show_icons=true&hide=stars&hide_rank=true&include_all_commits=true&card_width=420&border_radius=6&bg_color=FFFFFF&title_color=0284C7&text_color=1F2328&icon_color=0284C7&border_color=D0D7DE">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark-es.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light-es.svg">
     <img
       height="170"
-      alt="Estadísticas de GitHub de Truder3105: commits totales, pull requests, issues y repositorios en los que contribuyó"
-      src="https://github-readme-stats.vercel.app/api?username=Truder3105&locale=es&show_icons=true&hide=stars&hide_rank=true&include_all_commits=true&card_width=420&border_radius=6&bg_color=0D1117&title_color=38BDF8&text_color=E6EDF3&icon_color=38BDF8&border_color=30363D">
+      alt="Estadísticas de GitHub de Truder3105: commits públicos, repositorios públicos, pull requests e issues"
+      src="./assets/stats-dark-es.svg">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Truder3105&locale=es&layout=compact&langs_count=6&hide=jupyter%20notebook,html,css&card_width=320&border_radius=6&bg_color=0D1117&title_color=38BDF8&text_color=E6EDF3&border_color=30363D">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Truder3105&locale=es&layout=compact&langs_count=6&hide=jupyter%20notebook,html,css&card_width=320&border_radius=6&bg_color=FFFFFF&title_color=0284C7&text_color=1F2328&border_color=D0D7DE">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark-es.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/langs-light-es.svg">
     <img
       height="170"
       alt="Lenguajes más usados por Truder3105 en sus repositorios públicos"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=Truder3105&locale=es&layout=compact&langs_count=6&hide=jupyter%20notebook,html,css&card_width=320&border_radius=6&bg_color=0D1117&title_color=38BDF8&text_color=E6EDF3&border_color=30363D">
+      src="./assets/langs-dark-es.svg">
   </picture>
 </p>
 
